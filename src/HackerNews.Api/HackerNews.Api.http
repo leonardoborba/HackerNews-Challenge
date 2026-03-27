@@ -1,0 +1,6 @@
+@HackerNews.Api_HostAddress = http://localhost:5164
+
+GET {{HackerNews.Api_HostAddress}}/api/best-stories?n=5
+Accept: application/json
+
+###
